@@ -1,0 +1,146 @@
+
+
+メイン コンテンツに進む
+
+
+
+
+
+
+
+
+
+浩幸
+Microsoft 365 (Free)
+
+
+
+アップグレード
+
+Auto
+
+アップグレード
+
+
+vscodeのdeveloper setting ってどこにあるの？
+VS Code（Visual Studio Code）の Developer Settings（開発者設定） ですね。
+
+VS Codeにはいくつかの設定画面があります。
+
+① 通常の設定画面を開く
+VS Codeを起動
+左下の歯車アイコン（⚙）をクリック
+Settings（設定） を選択
+または、キーボードで Ctrl + , を押します。
+visualstudio
+
+② Developer（開発者）メニューを開く
+Ctrl + Shift + P を押す
+上部に検索欄が表示される
+Developer と入力する
+開発者向けのコマンドを選択する
+③ ちょっと教えてください
+探しているのは次のどちらですか？
+
+A. VS Codeの「Developer Settings」という設定画面
+
+B. 「Developer: Toggle Developer Tools」という開発者ツール
+
+どちらか教えてくれれば、画面の操作順に詳しく説明します。
+
+
+
+
+
+Favicon type
+ソース
+
+a
+了解です！😊
+
+VS Codeの Developer Settings（開発者設定） を探しているんですね。
+
+Windowsでの開き方
+VS Codeを起動します。
+Ctrl + , を押します。
+「設定（Settings）」画面が開きます。
+上部の検索欄に developer と入力します。
+関連する設定が表示されれば、そこから変更できます。
+visualstudio
+注意点
+VS Codeの標準設定には、独立した「Developer Settings」という名前の画面は確認できません。
+
+ひとつ教えてください
+Developer Settingsで何を設定したいですか？
+
+例えば、
+
+Pythonの実行環境
+デバッグ機能
+拡張機能
+AI（GitHub Copilot）
+目的が分かれば、該当する設定画面まで案内します。
+
+
+
+
+
+Favicon type
+ソース
+
+personal access tokens
+なるほど！😊
+
+Personal Access Tokens（個人用アクセストークン） を探しているんですね。
+
+それなら、VS Codeではなく、GitHubのWebサイトで設定します。
+
+① GitHubを開く
+GitHub にアクセス
+GitHubにログイン
+右上のプロフィール画像をクリック
+Settings をクリック
+左側メニューの一番下にある Developer settings をクリック
+Personal access tokens をクリック
+② トークンを作成する
+Fine-grained tokens を選択
+Generate new token をクリック
+トークン名を入力
+有効期限と必要なアクセス権限を設定
+Generate token をクリック
+GitHubは、可能な場合はFine-grained tokenの使用を推奨しています。
+github
+
+③ 直接開く方法
+こちらからアクセスできます。
+
+GitHub Personal Access Tokens
+
+※ トークンはパスワードと同じように大切に管理してください。
+
+質問
+今回、Personal Access Tokenを作る目的は、
+
+① VS CodeからGitHubに接続するため
+
+② PythonからGitHub APIを使うため
+
+どちらでしょうか？
+
+目的に合わせて、必要な権限の設定まで説明します。
+
+
+
+
+
+Favicon type
+ソース
+
+
+
+
+
+
+Copilot は AI であり、間違える可能性があります。
+
+
